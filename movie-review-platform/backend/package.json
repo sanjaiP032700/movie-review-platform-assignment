@@ -1,0 +1,18 @@
+{
+  "name": "movie-review-platform-backend",
+  "version": "1.0.0",
+  "description": "Backend for the movie review platform using Node.js, Express, and MongoDB.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": ["movie", "review", "platform"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^6.6.5"
+  }
+}
